@@ -4,6 +4,7 @@ Personal developer portfolio showcasing current software projects, business appl
 
 **Portfolio owner:** Saurabh Pandey  
 **GitHub:** https://github.com/devops-saurabhpandey  
+**LinkedIn:** https://www.linkedin.com/in/devopssaurabh  
 **Main portfolio page:** [index.html](./index.html)
 
 ## Current featured projects
@@ -71,6 +72,7 @@ HTML, CSS, JavaScript, React, Node.js, Express, MongoDB, Git/GitHub, Excel/MIS, 
 ## Contact
 
 - Email: saurabh9pan@gmail.com
+- LinkedIn: https://www.linkedin.com/in/devopssaurabh
 - WhatsApp: +91 73929 16676 — https://wa.me/917392916676
 - WhatsApp: +91 63876 50085 — https://wa.me/916387650085
 
