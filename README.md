@@ -1,87 +1,84 @@
-# Saurabh Pandey — Portfolio
+# Saurabh Pandey — Full Stack Developer (Career Transition)
 
-Personal developer portfolio showcasing current software projects, business applications, automation work and self-hosted infrastructure.
+**Non-technical professional transitioning into software development | Junior Full Stack Developer opportunities**
 
-**Portfolio owner:** Saurabh Pandey  
-**GitHub:** https://github.com/devops-saurabhpandey  
-**LinkedIn:** https://www.linkedin.com/in/devopssaurabh  
-**Main portfolio page:** [index.html](./index.html)
+I am an RTO Operations Executive at KTL Pvt. Ltd. with professional experience in operations, customer coordination, documentation, follow-ups and business data handling. I am transitioning into the IT industry and building practical web applications to combine my business-domain understanding with software development.
 
-## Current featured projects
+- **LinkedIn:** https://www.linkedin.com/in/devopssaurabh/
+- **GitHub:** https://github.com/devops-saurabhpandey
+- **Portfolio website:** https://devops-saurabhpandey.github.io/My-portfolio-/
+- **Resume:** See the resume PDF in this repository (if available).
 
-### 1. Shivasha — Global Technology Super App
-A React-based social community application and the foundation for a wider software ecosystem.
-- Repository: https://github.com/devops-saurabhpandey/shivasha
-- Frontend: https://devops-saurabhpandey.github.io/shivasha/
+## Career objective
 
-### 2. KTL Daily Tasks Management System
-A dealership operations tracker for customer and vehicle details, number-plate receipt, RC delivery and daily task follow-up.
-- Repository: https://github.com/devops-saurabhpandey/KTL-Daily-Tasks
-- Live service: https://ktl-daily-tasks.onrender.com/
+Seeking an entry-level / junior opportunity as a **Full Stack Developer, Junior Web Developer or Associate Software Developer**. I bring real-world operations experience, a problem-solving mindset and hands-on project practice. I am open to learning the team's stack and development practices.
 
-### 3. KTL PVT LTD — CRM & MIS
-A customer and lead management project focused on task assignment, follow-ups, management reporting and data export.
-- Repository: https://github.com/devops-saurabhpandey/KTL-PVT-LTD-
+## Technical skills
 
-### 4. Shivasha Self-Hosted Server Platform
-A reusable self-hosted infrastructure project intended to host multiple applications and reduce recurring hosting costs.
-- Repository: https://github.com/devops-saurabhpandey/github-server-platform
+- **Frontend:** HTML, CSS, JavaScript, Bootstrap, React
+- **Backend:** Node.js, Express, Python, Flask, FastAPI, PHP
+- **Databases:** MySQL, MongoDB, SQL
+- **Tools & workflow:** Git, GitHub, VS Code, Postman, Docker, Linux
+- **Additional:** REST API integration, CRUD workflows, responsive UI, CSV/JSON data handling, basic automation and MIS reporting
 
-### 5. SHIVASHA AI Prompt Library
-A prompt discovery and management platform integrated into the SHIVASHA app, with a separately buildable website. The merged implementation includes prompt categories, search, favourites, collections, submissions, moderation, ratings and reports.
-- Repository: https://github.com/devops-saurabhpandey/shivasha
-- Merged implementation: https://github.com/devops-saurabhpandey/shivasha/pull/68
-- Status: implementation merged; production rollout, database seeding and provider configuration remain to be completed.
+*Skills listed reflect my learning and project exposure; proficiency varies by technology.*
 
-### 6. Shivasha Global AI Marketplace
-A unified marketplace roadmap inside the existing Shivasha app, covering AI services, web/software, global projects, business directory, freelancers, education, finance and e-commerce.
-- Repository: https://github.com/devops-saurabhpandey/shivasha
-- Status: roadmap / in development; not presented as a completed production marketplace.
+## Selected projects
 
-### 7. Enterprise MIS & Analytics Platform
-A portfolio case study for business dashboards, KPI reporting, data import/export, analytics and operational workflows using sample data.
-- Repository: https://github.com/devops-saurabhpandey/My-portfolio-
-- Status: in development; demonstrative case study, not an official enterprise client project.
+### 1. Shivasha — Web application project
+A React-based application with a Node.js/Express API. The repository contains frontend and backend code and documents current implementation alongside planned work.
+- **Code:** https://github.com/devops-saurabhpandey/shivasha
+- **Frontend demo:** https://devops-saurabhpandey.github.io/shivasha/
+- **Stack in repository:** React, Vite, Node.js, Express, MongoDB/Mongoose, JWT, Socket.IO
+- **Status:** Existing application / ongoing development. Some integrations and production configuration remain incomplete; see the repository README.
 
-### 8. Shivasha Global Projects & Leads
-An international projects and lead-discovery module being developed inside the existing SHIVASHA main app, not as a separate app. Planned coverage includes the USA, UK, Australia, Canada, UAE, Germany, Singapore and other markets, across multiple industries.
-- Repository: https://github.com/devops-saurabhpandey/shivasha
-- Status: in development; project discovery and authorized-source integration are being built.
+### 2. KTL CRM & MIS — Progressive Web App
+A mobile-friendly business workflow prototype for customer and lead records, task assignment, follow-ups and basic MIS reporting.
+- **Code:** https://github.com/devops-saurabhpandey/KTL-PVT-LTD-
+- **Demo:** https://devops-saurabhpandey.github.io/KTL-PVT-LTD-/
+- **Features:** Dashboard metrics, task tracking, CSV export, printable reports, JSON backup/restore and offline app-shell caching.
+- **Current limitation:** This version stores data in browser local storage; it does not yet provide shared multi-user storage, login or cloud sync.
 
-## Portfolio contents
+### 3. KTL Daily Tasks — Vehicle task tracker
+A mobile-friendly application concept for tracking customer/vehicle tasks, number-plate receipt, RC receipt and follow-ups.
+- **Code:** https://github.com/devops-saurabhpandey/KTL-Daily-Tasks
+- **Demo/service:** https://ktl-daily-tasks.onrender.com/
+- **Stack:** Node.js and MongoDB.
+- **Current limitation:** The repository README notes that authentication and access controls are not implemented. Do not use it for sensitive customer information.
 
-- Professional introduction and experience
-- Technical skills and tools
-- Current projects and repository links
-- Education and contact information
-- Resume download: `Saurabh_Pandey_ATS_Resume_Updated.pdf`
-- Responsive mobile-friendly layout
+### 4. Personal portfolio
+A responsive portfolio website bringing together my background, skills and development work.
+- **Code:** https://github.com/devops-saurabhpandey/My-portfolio-
+- **Website:** https://devops-saurabhpandey.github.io/My-portfolio-/
+
+## Professional experience
+
+**RTO Operations Executive — KTL Pvt. Ltd.**  
+*2022–Present*
+- Handle vehicle registration and RC-related operational workflows.
+- Coordinate with customers and dealerships and follow up on pending cases.
+- Manage documentation, portal-based processes and operational records.
+- Work with customer/vehicle data and support day-to-day process tracking.
+
+This experience helps me understand practical business workflows and translate operational needs into software requirements.
 
 ## Education
 
-- PGDCA, Prayagdas Tomar Education Pvt. Ltd. (2021–2022) — 86.50%
-- D.El.Ed., NIOS (2017–2019) — 77.71%
-- Bachelor of Arts, CSJM University, Kanpur (2008–2010) — 53%
-- Intermediate, Allahabad Board — 61%
-- High School, Allahabad Board — 59%
+- **PGDCA** — 2021–2022 | 86.50%
+- **D.El.Ed. (NIOS)** — 2017–2019 | 77.71%
+- **B.A., CSJM University, Kanpur** — 2008–2010 | 53%
+- **Intermediate** — 61%
+- **High School** — 59%
 
-## Technologies and learning areas
+## What I am looking for
 
-HTML, CSS, JavaScript, React, Node.js, Express, MongoDB, Git/GitHub, Excel/MIS, Docker, Docker Compose and Linux.
+- Junior Full Stack Developer
+- Junior Web Developer
+- Associate Software Developer
+- Software Developer Trainee
 
-## Contact
+I welcome opportunities where I can contribute, receive code reviews and grow through real-world development work.
 
-- Email: saurabh9pan@gmail.com
-- LinkedIn: https://www.linkedin.com/in/devopssaurabh
-- WhatsApp: +91 73929 16676 — https://wa.me/917392916676
-- WhatsApp: +91 63876 50085 — https://wa.me/916387650085
+---
 
-## Run locally
-
-This portfolio is a static website. Open `index.html` in a browser, or serve this folder with any static web server.
-
-## GitHub Pages
-
-The site is configured as a static HTML/CSS/JavaScript portfolio and can be published from the repository's `main` branch using GitHub Pages.
-
-Project descriptions distinguish active code from planned or in-progress capabilities; they should not be read as claims that every feature is production-complete.
+**Note for recruiters:** My professional experience is in operations, while my move into software development is a deliberate career transition supported by technical learning and hands-on projects. Please review the linked repositories for the actual code and each project's documented status.
